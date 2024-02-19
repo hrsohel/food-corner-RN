@@ -4,7 +4,7 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "start": "nodemon --exec electron ."
+    "start": "node init && nodemon --exec electron ."
   },
   "dependencies": {
     "electron": "^26.2.1",
